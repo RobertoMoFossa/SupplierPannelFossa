@@ -1,7 +1,7 @@
 from common.models import InvenTreeSetting
 
-from inventree_supplier_panel.request_wrappers import Wrappers
-from inventree_supplier_panel.meta_access import MetaAccess
+from supplierpannelfossa.request_wrappers import Wrappers
+from supplierpannelfossa.meta_access import MetaAccess
 from urllib.parse import quote
 import json
 

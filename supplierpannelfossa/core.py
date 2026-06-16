@@ -118,7 +118,7 @@ class SupplierPannelFossa(SettingsMixin, UrlsMixin, InvenTreePlugin):
         return f"""
         <p>Setup:</p>
         <ol>
-        <li>Read the <a href="https://github.com/SergeoLacruz/inventree-supplier-panel"> docu </a> on github</li>
+        <li>Read the <a href="https://github.com/RobertoMoFossa/SupplierPannelFossa"> docu </a> on github</li>
         <li>Enable the plugin</li>
         <li>Put all required keys into settings</li>
         <li>Enjoy</li>

@@ -48,7 +48,7 @@ If you created more than 1000 requests within 24 hours:
 """
 from common.models import InvenTreeSetting
 
-from inventree_supplier_panel.request_wrappers import Wrappers
+from supplierpannelfossa.request_wrappers import Wrappers
 import re
 import json
 

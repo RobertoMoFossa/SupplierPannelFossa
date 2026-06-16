@@ -1,4 +1,4 @@
-from inventree_supplier_panel.request_wrappers import Wrappers
+from supplierpannelfossa.request_wrappers import Wrappers
 
 
 class Farnell():
